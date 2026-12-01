@@ -6,8 +6,8 @@ Access-control system built around an ESP32. It authenticates users with a finge
 
 ## Demo
 - Video (prototype): <[YOUTUBE_SHORT_LINK](https://youtube.com/shorts/Iw_KyXSW_Es?si=ZKtn1WjN4oLXd5Lk)>
-- Final assembly: ![Final assembly](images/final-assembly.jpg)
-- Telegram notifications: ![Telegram](images/telegram-notifications.png)
+- Final assembly: ![Final assembly](biometric-door-lock-esp32/images/final-assembly.jpg)
+- Telegram notifications: ![Telegram](biometric-door-lock-esp32/images/telegram-notifications.png)
 
 ## Features
 - Fingerprint enrollment and verification (AS608), up to 10 users with names stored in NVS
